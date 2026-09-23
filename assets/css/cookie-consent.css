@@ -344,6 +344,13 @@
 		padding: 12px 16px;
 		gap: 10px;
 	}
+	/* En columna, el eje principal del flexbox pasa a ser el vertical:
+	   el "320px" de flex-basis (pensado para el ancho en escritorio) se
+	   aplicaba entonces como alto mínimo del bloque de texto, dejando un
+	   hueco enorme antes de los botones. En móvil no debe fijar tamaño. */
+	.rgpdcc-banner-content {
+		flex: 0 0 auto;
+	}
 	/* En móvil el título es redundante con el texto: lo quitamos para
 	   que el banner ocupe mucha menos altura de pantalla. */
 	.rgpdcc-title {
